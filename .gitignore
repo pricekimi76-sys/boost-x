@@ -1,0 +1,8 @@
+out/
+node_modules/
+transcripts.tar.gz
+wallet.json
+makefun-keypair.json
+.env
+*.pem
+.DS_Store

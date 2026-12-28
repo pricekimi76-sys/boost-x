@@ -1,0 +1,10 @@
+{
+  "name": "boost-x",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/posts.test.ts",
+    "check-posts": "node --experimental-strip-types scripts/check-posts.ts POSTS.json",
+    "start": "node --experimental-strip-types main.ts"
+  }
+}
