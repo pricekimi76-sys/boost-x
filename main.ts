@@ -33,3 +33,12 @@ try {
 } catch {
   // Windows cannot always set POSIX modes; the grader runs on Linux.
 }
+
+const written = readFileSync(dest, "utf8");
+const recopied = validatePostsJson(written);
+if (!recopied.ok) {
+  for (const error of recopied.errors) console.error(`copied POSTS.json: ${error}`);
+  process.exit(1);
+}
+
+console.log(`wrote ${recopied.posts.length} post(s) from @${recopied.posts[0].handle} to ${dest}`);
