@@ -1,8 +1,8 @@
 # boost-x
 
 [![make.fun bounty](https://make.fun/badge/boost-x-daily-20261227-2000.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261227-2000/OWNER/REPO/rank.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261227-2000/OWNER/REPO/reward.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261227-2000/pricekimi76-sys/boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261227-2000/pricekimi76-sys/boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261227-2000)
 
 This repository hands in up to four public X posts. Each post quotes, or replies directly to, a different newest post from [@makefunai](https://x.com/makefunai). `main.ts` checks `POSTS.json` and copies it to the output directory.
 
